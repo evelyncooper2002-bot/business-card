@@ -1,0 +1,33 @@
+body{
+    margin: 20px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+.avatar{
+    width: 150px;
+}
+.card{
+    width: 400px;
+    margin: 0px auto;
+
+    align-items: center;
+    padding:20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background-color: e29578;
+    color: ffe5ec;
+    border-radius: 5px;
+    
+}
+.border-blue{
+
+    align-items: center;
+     border-bottom: 3px solid #eacdc2 ;
+    
+    
+}
+img{
+    border-radius: 10px;
+   
+}
